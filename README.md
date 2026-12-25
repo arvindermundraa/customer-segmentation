@@ -8,7 +8,7 @@ An end-to-end unsupervised machine learning pipeline that segments retail custom
 
 ## Results
 
-All numbers are from `report.pdf`.
+Numbers are from the notebook and `report.pdf`. The report gives 0.449 as the DBSCAN silhouette for the 3-cluster fit; the notebook output shows 0.426.
 
 | Step | Result |
 |---|---|
@@ -16,7 +16,7 @@ All numbers are from `report.pdf`.
 | Features | 8 RFM and behavioural features per customer |
 | PCA | 4 components explain 93.59% of total variance |
 | Model selected | K-Means with k = 3 (highest Calinski-Harabasz index, 2,790.7, and balanced cluster sizes) |
-| DBSCAN | Silhouette 0.449 on non-noise points, but clusters of 62.2%, 35.4% and 0.1% of customers |
+| DBSCAN | Silhouette 0.426 on non-noise points, but clusters of 62.2%, 35.4% and 0.1% of customers, plus 2.3% noise. The best silhouette in the parameter search, 0.449, is from a different, 2-cluster fit |
 | Validation | Logistic regression predicting the segment label: 99.65% test accuracy (862 held-out customers); 99.45% ± 0.34% in 5-fold cross-validation |
 
 ---
