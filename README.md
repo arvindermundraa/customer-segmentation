@@ -1,6 +1,6 @@
 # Customer Segmentation Engine
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.x-orange) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.x-orange) ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 An end-to-end unsupervised machine learning pipeline that segments retail customers into actionable groups using **RFM feature engineering**, **PCA dimensionality reduction**, and three clustering algorithms with rigorous statistical evaluation.
 

@@ -2,7 +2,7 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn
+scikit-learn>=1.8  # l1_ratio selects the L1 penalty
 scipy
 openpyxl
 jupyter
